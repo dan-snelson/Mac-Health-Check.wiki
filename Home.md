@@ -29,7 +29,7 @@ Mac Health Check is particularly valuable in IT support workflows, serving as an
 - Mac can execute policies
 - Validates Network Access Controls
 
-Step Ninety-nine for Tier 2
+### Step Ninety-nine for Tier 2
 - Initial assessment for support sessions
 - Easily confirms remediation efforts
 - Provides peace-of-mind for end-users
