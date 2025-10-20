@@ -1,3 +1,5 @@
+# Mac Health Check
+
 > A practical and user-friendly approach to surfacing Mac health information directly to end-users via Jamf Pro Self Service
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Mac-Health-Check/refs/heads/main/images/MHC_2.4.0_Firewall.png" width="600" alt="Mac Health Check (2.4.0)"  />
