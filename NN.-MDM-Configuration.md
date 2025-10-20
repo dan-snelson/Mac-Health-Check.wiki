@@ -17,7 +17,7 @@ Coming soon …
 
 ## Mosyle
 
-Mosyle Admins can leverage the included [`createSelfExtracting.zsh`](https://github.com/dan-snelson/Mac-Health-Check/blob/MDM-agnostic/Resources/createSelfExtracting.zsh) script to encode their customized Mac Health Check script and easily deploy via Mosyle Self-Service. 
+Mosyle Admins can leverage the included [`createSelfExtracting.zsh`](https://github.com/dan-snelson/Mac-Health-Check/blob/MDM-agnostic/Resources/createSelfExtracting.zsh) script to quickly encode their customized Mac Health Check script and easily deploy via Mosyle Self-Service. 
 
 
 
